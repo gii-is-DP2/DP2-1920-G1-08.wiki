@@ -38,28 +38,20 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 
 ## Historias de usuario
 
-```
-git clone https://github.com/gii-is-DP2/spring-petclinic.git
-cd spring-petclinic
-./mvnw package
-java -jar target/*.jar
-```
+
 
 
 
 
 ```
 **HU-001**
+
 Como propietario
-
 quiero poder registrarme en la página web
-
 para dar de alta mi propiedad en venta.
 
-Escenario positivo: El propietario se registra.
-
-Escenario negativo: No se da de alta ninguna vivienda.
-
-Pareja encargada: Álvaro Díaz-Ligüeri y Santiago Martín
+**Escenario positivo:** El propietario se registra.
+**Escenario negativo:** No se da de alta ninguna vivienda.
+**Pareja encargada:** Álvaro Díaz-Ligüeri y Santiago Martín
 ```
 
