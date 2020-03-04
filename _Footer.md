@@ -36,15 +36,4 @@ En este sprint se añadirán las historias de usuario 2, 4 y 5. Se añadirán la
 Para este último sprint deberán realizarse las dos últimas historias de usuario y sus pruebas respectivamente. 
 
 
-## Historias de usuario
-
-**HU-001**
-
-Como propietario
-quiero poder registrarme en la página web
-para dar de alta mi propiedad en venta.
-
-**Escenario positivo:** El propietario se registra.
-**Escenario negativo:** No se da de alta ninguna vivienda.
-**Pareja encargada:** Álvaro Díaz-Ligüeri y Santiago Martín
 
