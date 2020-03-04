@@ -20,7 +20,7 @@ Inmocasa es una aplicación de una inmobiliaria en la que las personas se pueden
 
 ## Diagrama conceptual
 
-
+![](https://github.com/gii-is-DP2/DP2-1920-G1-08/blob/master/modelo-conceptual.jpeg)
 
 
 ## Planificación temporal
