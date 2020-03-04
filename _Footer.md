@@ -39,6 +39,16 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 ## Historias de usuario
 
 ```
+git clone https://github.com/gii-is-DP2/spring-petclinic.git
+cd spring-petclinic
+./mvnw package
+java -jar target/*.jar
+```
+
+
+
+
+```
 **HU-001**
 Como propietario
 
