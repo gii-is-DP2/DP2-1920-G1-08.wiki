@@ -40,7 +40,6 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 
 ```
 **HU-001**
-HU-001
 Como propietario
 
 quiero poder registrarme en la página web
