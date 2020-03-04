@@ -16,4 +16,9 @@ Inmocasa es una aplicación de una inmobiliaria en la que las personas se pueden
 *	Visita
 *	Compra
 *	Vivienda
-*       Habitación
+*	Habitación
+
+## Diagrama conceptual
+
+
+
