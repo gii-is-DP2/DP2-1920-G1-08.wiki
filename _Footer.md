@@ -32,7 +32,7 @@ En este sprint se van a realizar las historias de usuario core, los más importa
 *	**Sprint 2**. Empezará el día 31 de marzo y acabará el día 11 de mayo.
 En este sprint se añadirán las historias de usuario 2, 4 y 5. Se añadirán las pruebas unitarias relativas a estas tres historias de usuarios y se realizarán las pruebas de integración relativas a todas las HU implementadas hasta la fecha. Además, deberán estar implementadas el 85% de las pruebas de interfaz.
 
-**	**Sprint 3**. Empezará el día 12 de mayo y acabará el día 5 de junio.
+*	**Sprint 3**. Empezará el día 12 de mayo y acabará el día 5 de junio.
 Para este último sprint deberán realizarse las dos últimas historias de usuario y sus pruebas respectivamente. 
 
 
