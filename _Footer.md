@@ -45,11 +45,9 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** dar de alta mi propiedad en venta.
 **Escenario positivo** El propietario se registra con DNI 12345678A, nombre Álvaro, apellidos Martín Molina, género otro, teléfono 698754123, fecha nacimiento 10/10/1990, email alvmarmol, contraseña inmocasa y sin ser inmobiliaria.
 **Escenario negativo** El propietario se puede registrar a pesar de que la contraseña no cumple los requisitos.
-**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**   Propietario
  
-
-
 | HU-002 | 
 | ------------- | 
 |**Como** propietario
@@ -57,9 +55,8 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** poder aceptar o rechazar las ofertas de los clientes.
 **Escenario positivo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín, este ve la oferta y decide rechazarla.
 **Escenario negativo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín él la acepta y aparece como rechazada.
-**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**  Propietario, vivienda y cliente.
-
 
 | HU-003 | 
 | ------------- | 
@@ -78,7 +75,7 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** hacer una descripción mejor de esta.
 **Escenario positivo** El propietario Álvaro Martín añade comentarios en su vivienda y estos aparecen en la descripción de la vivienda y es visible por lo demás usuarios.
 **Escenario negativo** Tras añadir el propietario Álvaro Martín comentarios descriptivos de su vivienda estos no se muestran todos para el resto de los usuarios.
-**Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**  Propietario y vivienda.
 
 | HU-005 | 
@@ -91,7 +88,6 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Valoraciones, propietario, vivienda y visita.
 
-
 | HU-006 | 
 | ------------- | 
 |**Como** propietario
@@ -99,7 +95,7 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** facilitar su venta.
 **Escenario positivo** A medida que el propietario publica una vivienda a la web le añado fotos para que esta sea más visible.
 **Escenario negativo** El propietario añade las fotos a la vivienda que está publicando, pero estas no les aparecen a los clientes.
-**Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**  Propietario y vivienda.
 
 | HU-007 | 
@@ -109,18 +105,42 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** vender/comprar viviendas.
 **Escenario positivo** : El propietario Álvaro Martín se registra como cliente siendo propietario y ahora tiene el rol de ambos.
 **Escenario negativo** El propietario Álvaro Martín al registrarse como cliente pierde su rol de propietario y desaparecen sus viviendas publicadas.
-**Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**  Cliente y propietario.
 
-| HU-007 | 
+| HU-008 | 
 | ------------- | 
-|**Como** cliente ó propietario
-**quiero** poder ser también propietario/cliente
-**para** vender/comprar viviendas.
-**Escenario positivo** : El propietario Álvaro Martín se registra como cliente siendo propietario y ahora tiene el rol de ambos.
-**Escenario negativo** El propietario Álvaro Martín al registrarse como cliente pierde su rol de propietario y desaparecen sus viviendas publicadas.
+|**Como** cliente
+**quiero** hacer una búsqueda por zonas
+**para** buscar solo aquellas que me interesan.
+**Escenario positivo** : Tras el cliente hacer click en una zona aparecen las viviendas situadas en esta.
+**Escenario negativo** Tras el cliente clickar en una zona donde sí hay viviendas sale un error "No existen viviendas en esta zona"
+**Pareja encargada**   Alba Burdallo y Alejandro Molina.
+**Entidades**  Cliente y vivienda.
+
+
+| HU-009 | 
+| ------------- | 
+|**Como** cliente
+**quiero** ver un listado de todas las publicaciones recientes
+**para** estar al tanto de las nuevas viviendas en venta.
+**Escenario positivo** El resultado de la búsqueda con fecha 10/01/2020 muestras las viviendas publicadas posterior a esa fecha.
+**Escenario negativo** El resultado de la búsqueda con fecha 10/01/2020 muestras las viviendas publicadas anteriores a esa fecha. 
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
-**Entidades**  Cliente y propietario.
+**Entidades**  Cliente y vivienda
+
+| HU-010 | 
+| ------------- | 
+|**Como** cliente
+**quiero** hacer una búsqueda por rangos de precio
+**para** escoger la que más se ajusta a mi presupuesto.
+**Escenario positivo** :  El cliente hace una búsqueda en la que el precio debe oscilar entre 150000 y 200000.
+**Escenario negativo** Las viviendas mostradas tienen un precio mayor a 200000.
+**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Entidades**  Cliente y vivienda.
+
+
+
 
 
 
