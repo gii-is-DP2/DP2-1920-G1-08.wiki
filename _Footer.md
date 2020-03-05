@@ -1,8 +1,8 @@
 # Índice 📌
-1. Descripción del proyecto.
-2. Entidades y Diagrama conceptual.
-3. Planificación temporal.
-4. Historias de usuario.
+* Descripción del proyecto.
+* Entidades y Diagrama conceptual.
+* Planificación temporal.
+* Historias de usuario.
 
 
 ## Descripción 📋
