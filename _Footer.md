@@ -8,7 +8,7 @@
 
 ## Miembros del grupo G1-08
 
-| Nombre| Apellidos |
+| Apellidos | Nombre |
 | ------------- | ------------- |
 | Burdallo Narváez  | Alba  |
 | Díaz-Ligüeri Ascaso  | Álvaro  |
