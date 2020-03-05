@@ -152,6 +152,115 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **Entidades**  Cliente y vivienda.
 
 
+| HU-011 | 
+| ------------- | 
+|**Como** cliente
+**quiero** poder denunciar los anuncios que sean una estafa
+**para** que sean eliminados.
+**Escenario positivo** : : El cliente Pepito Pérez rellena el formulario de la denuncia al propietario Álvaro Martín ya que ha publicado viviendas falsas.
+**Escenario negativo** Tras el cliente Pepito Pérez realizar la denuncia al propietario Álvaro Martín esta queda registrada pero no aparece a quien es realizada.
+**Pareja encargada** Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Entidades**  Cliente y vivienda.
+
+| HU-012 | 
+| ------------- | 
+|**Como** cliente
+**quiero** guardar mis "casas favoritas"
+**para** tener un mejor control sobre ellas.
+**Escenario positivo** :  El cliente Pepito Pérez añade las viviendas que más le gustan a su lista de favoritos..
+**Escenario negativo** Cuando el cliente accede a la lista de favoritas aparecen todas las viviendas que él haya visto, las haya añadido o no a la lista de favoritos.
+**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Entidades**  Cliente y vivienda.
+
+| HU-010 | 
+| ------------- | 
+|**Como** cliente
+**quiero** hacer una búsqueda por rangos de precio
+**para** escoger la que más se ajusta a mi presupuesto.
+**Escenario positivo** :  El cliente hace una búsqueda en la que el precio debe oscilar entre 150000 y 200000.
+**Escenario negativo** Las viviendas mostradas tienen un precio mayor a 200000.
+**Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Entidades**  Cliente y vivienda.
+
+| HU-013 | 
+| ------------- | 
+|**Como** cliente
+**quiero** añadir una puntuación y comentarios a las visitas que he realizado.
+**para** valorar mi experiencia y compartirla con otros usuarios.
+**Escenario positivo** :  El cliente Pepito Pérez tras realizar una visita decide hacer una valoración de esta a la que le pone un 8 y le añade como comentario que han sido muy atentos con él.
+**Escenario negativo** : Tras realizar la visita el cliente Pepito Pérez decide hacer una valoración en la que comenta que han sido atentos con él pero no da ninguna puntuación.
+**Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Entidades**  Cliente, valoraciones y visita.
+
+| HU-014 | 
+| ------------- | 
+|**Como** cliente
+**quiero** visualizar las fechas y horas de visitas de una vivienda.
+**para** poder acudir a verla.
+**Escenario positivo** :  El cliente hace una búsqueda en la que el precio debe oscilar entre 150000 y 200000.
+**Escenario negativo**: El cliente tras hacer click en una vivienda ve las posibles fechas de visita y acude un día de esos y en el momento que lo hace no hay nadie allí para enseñarle la vivienda en cuestión.
+**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Entidades**  Cliente y vivienda.
+
+| HU-015 | 
+| ------------- | 
+|**Como** cliente
+**quiero** saber los servicios disponibles cercanos a la vivienda
+**para** tener una mayor información sobre ella.
+**Escenario positivo** :  El cliente tras hacer click en una vivienda en concreto ve en sus características los servicios disponibles que tiene cerca.
+**Escenario negativo**: El cliente tras hacer click en una vivienda en un concreto para ver los servicios cercanos que tiene, estos le aparecen vacío.
+**Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
+**Entidades**  Cliente y vivienda.
+
+| HU-016 | 
+| ------------- | 
+|**Como** cliente
+**quiero** filtrar las viviendas según el número de habitaciones, si son aptos para movilidad reducida, etc.
+**Escenario positivo** :   Tras hacer click un cliente en una zona aparecen todas las viviendas de esta.
+**Escenario negativo**  Cuando el cliente clicka en una zona aparece un mensaje de error de no hay vivienda en esta zona.
+
+**Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Entidades**  Cliente,habitación y vivienda.
+
+| HU-017 | 
+| ------------- | 
+|**Como** cliente
+**quiero** enviar mensajes al propietario de una vivienda
+**para** pedir más información sobre la vivienda.
+**Escenario positivo** :  El cliente Pepito Pérez le envía al propietario Álvaro Martín para solicitar más información sobre la vivienda que tiene este en la avenida de Reina Mercedes.  El mensaje que es recibido por Álvaro tiene como asunto: Vivienda Reina Mercedes..
+**Escenario negativo** El cliente Pepito Pérez envía el mensaje a Álvaro Martín sin ningún asunto. A pesar de ello Álvaro Martín recibe el mensaje.
+**Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
+**Entidades**  Cliente,propietario y mensaje.
+
+| HU-018 | 
+| ------------- | 
+|**Como** cliente
+**quiero** realizar ofertas a las viviendas
+**para** comprar aquella que me interese.
+**Escenario positivo**  El cliente Pepito Pérez realiza una oferta de 1500000 por la vivienda de Reina Mercedes y queda en estado pendiente.
+**Escenario negativo** La oferta realizada por el cliente Pepito Pérez es rechazada automáticamente.
+**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Entidades**  Cliente,compra y vivienda.
+
+| HU-019 | 
+| ------------- | 
+|**Como** administrador
+**quiero** ver la demanda y el número de ofertas que se han realizado
+**para** controlar el uso de la página web.
+**Escenario positivo** : El usuario administrador realiza una puja por una vivienda y cuando va a ver el control de todas las pujas le aparece.
+**Escenario negativo** : Tras realizar una puja por una vivienda, la puja de esta aparece por duplicado.
+**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Entidades**  UsuarioAdmin,compra y vivienda.
+
+| HU-020 | 
+| ------------- | 
+|**Como** administrador
+**quiero** tener la posibilidad de eliminar un anuncio
+**para** evitar fraudes o spam.
+**Escenario positivo** :  Tras recibir una denuncia de fraude y comprobarse que esta es verdad el usuarioAdmin decide eliminar esta vivienda y ya no aparecerá más en las búsquedas.
+**Escenario negativo** : Tras recibir una denuncia de fraude y comprobarse que esta es verdad el usuarioAdmin decide eliminar esta vivienda y se eliminan todas las que hay en la misma zona.
+**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Entidades** UsuarioAdmin y vivienda.
 
 
 
