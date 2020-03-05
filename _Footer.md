@@ -48,6 +48,8 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**   Propietario
  | 
+
+
 | HU-002 | 
 | ------------- | 
 |
