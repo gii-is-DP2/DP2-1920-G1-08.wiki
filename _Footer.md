@@ -48,6 +48,19 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**   Propietario
  | 
-
+| HU-002 | 
+| ------------- | 
+|
+**Como** propietario
+**quiero** ver las solicitudes de compra de mi vivienda
+**para** poder aceptar o rechazar las ofertas de los clientes.
+**Escenario positivo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín, este ve la oferta y decide rechazarla.
+**Escenario negativo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín él la acepta y aparece como rechazada.
+**Pareja encargada** Álvaro Díaz-Ligüeri y Santiago Martín
+**Entidades**
+propietario
+vivienda
+cliente.
+|
 
 
