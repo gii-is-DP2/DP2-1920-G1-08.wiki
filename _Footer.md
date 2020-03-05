@@ -47,7 +47,7 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **Escenario negativo** El propietario se puede registrar a pesar de que la contraseña no cumple los requisitos.
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**   Propietario
- | 
+ 
 
 
 | HU-002 | 
