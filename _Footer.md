@@ -209,7 +209,6 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **quiero** filtrar las viviendas según el número de habitaciones, si son aptos para movilidad reducida, etc.
 **Escenario positivo** :   Tras hacer click un cliente en una zona aparecen todas las viviendas de esta.
 **Escenario negativo**  Cuando el cliente clicka en una zona aparece un mensaje de error de no hay vivienda en esta zona.
-
 **Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente,habitación y vivienda.
 
