@@ -1,9 +1,21 @@
 # Índice 📌
+* Miembros del equipo
 * Descripción del proyecto.
 * Entidades y Diagrama conceptual.
 * Planificación temporal.
 * Historias de usuario.
 
+
+## Miembros del grupo G1-08
+
+| Nombre| Apellidos |
+| ------------- | ------------- |
+| Burdallo Narváez  | Alba  |
+| Díaz-Ligüeri Ascaso  | Álvaro  |
+| Esteban Castrillo | Álvaro|
+| Martín Gómez  | Santiago  |
+| Molina Morales| Alejandro|
+| Saavedra Gómez | Miguel Emmanuel|
 
 ## Descripción 📋
 
