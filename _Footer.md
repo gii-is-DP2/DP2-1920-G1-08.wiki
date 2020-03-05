@@ -35,6 +35,8 @@ En este sprint se añadirán las historias de usuario 2, 4 y 5. Se añadirán la
 *	**Sprint 3**. Empezará el día 12 de mayo y acabará el día 5 de junio.
 Para este último sprint deberán realizarse las dos últimas historias de usuario y sus pruebas respectivamente. 
 
+## Historias de usuario
+
 
 | HU-001 | 
 | ------------- | 
