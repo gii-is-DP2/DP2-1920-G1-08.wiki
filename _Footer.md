@@ -50,16 +50,15 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
  
 
 
-| HU-002 | 
+| HU-001 | 
 | ------------- | 
-|
-**Como** propietario
-**quiero** ver las solicitudes de compra de mi vivienda
-**para** poder aceptar o rechazar las ofertas de los clientes.
-**Escenario positivo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín, este ve la oferta y decide rechazarla.
-**Escenario negativo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín él la acepta y aparece como rechazada.
-**Pareja encargada** Álvaro Díaz-Ligüeri y Santiago Martín
-**Entidades** propietario, vivienda y cliente.
+|**Como** propietario
+**quiero** poder registrarme en la página web
+**para** dar de alta mi propiedad en venta.
+**Escenario positivo** El propietario se registra con DNI 12345678A, nombre Álvaro, apellidos Martín Molina, género otro, teléfono 698754123, fecha nacimiento 10/10/1990, email alvmarmol, contraseña inmocasa y sin ser inmobiliaria.
+**Escenario negativo** El propietario se puede registrar a pesar de que la contraseña no cumple los requisitos.
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
+**Entidades**   Propietario
 
 
 
