@@ -35,7 +35,7 @@ Inmocasa es una aplicación de una inmobiliaria en la que las personas se pueden
 ![](https://github.com/gii-is-DP2/DP2-1920-G1-08/blob/master/modelo-conceptual.jpeg)
 
 
-## Planificación temporal
+## Planificación temporal :clock1:
 El desarrollo del proyecto se va a dividir en 4 sprints. Teniendo en cuenta que el primer sprint es de preparación de entornos y planificación, los siguientes sprints serían: 
 
 *	**Sprint 1**. Empezará el día 3 de marzo y acabará el día 30 de marzo.
