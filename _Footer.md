@@ -45,8 +45,8 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** dar de alta mi propiedad en venta.
 **Escenario positivo** El propietario se registra con DNI 12345678A, nombre Álvaro, apellidos Martín Molina, género otro, teléfono 698754123, fecha nacimiento 10/10/1990, email alvmarmol, contraseña inmocasa y sin ser inmobiliaria.
 **Escenario negativo** El propietario se puede registrar a pesar de que la contraseña no cumple los requisitos.
-**Pareja encargada** Álvaro Díaz-Ligüeri y Santiago Martín
-**Entidades** Propietario
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
+**Entidades**   Propietario
  | 
 
 
