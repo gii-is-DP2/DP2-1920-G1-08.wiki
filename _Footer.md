@@ -1,4 +1,4 @@
-# Índice
+# Índice 📌
 1. Descripción del proyecto.
 2. Entidades y Diagrama conceptual.
 3. Planificación temporal.
