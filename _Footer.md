@@ -172,15 +172,6 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
 **Entidades**  Cliente y vivienda.
 
-| HU-010 | 
-| ------------- | 
-|**Como** cliente
-**quiero** hacer una búsqueda por rangos de precio
-**para** escoger la que más se ajusta a mi presupuesto.
-**Escenario positivo** :  El cliente hace una búsqueda en la que el precio debe oscilar entre 150000 y 200000.
-**Escenario negativo** Las viviendas mostradas tienen un precio mayor a 200000.
-**Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
-**Entidades**  Cliente y vivienda.
 
 | HU-013 | 
 | ------------- | 
