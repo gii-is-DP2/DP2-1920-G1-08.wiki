@@ -169,7 +169,7 @@ Para este último sprint deberán realizarse las dos últimas historias de usuar
 **para** tener un mejor control sobre ellas.
 **Escenario positivo** :  El cliente Pepito Pérez añade las viviendas que más le gustan a su lista de favoritos..
 **Escenario negativo** Cuando el cliente accede a la lista de favoritas aparecen todas las viviendas que él haya visto, las haya añadido o no a la lista de favoritos.
-**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente y vivienda.
 
 
