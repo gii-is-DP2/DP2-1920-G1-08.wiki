@@ -39,7 +39,7 @@ Inmocasa es una aplicación de una inmobiliaria en la que las personas se pueden
 El desarrollo del proyecto se va a dividir en 4 sprints. Teniendo en cuenta que el primer sprint es de preparación de entornos y planificación, los siguientes sprints serían: 
 
 *	**Sprint 1**. Empezará el día 3 de marzo y acabará el día 30 de marzo.
-En este sprint se van a realizar las historias de usuario core, los más importantes del aplicativo. Estas serían: HU-001,2,3, 9, 10, 11, 13, 14, 15, 18, 19, 20. Además de realizar el desarrollo de estas, se deberá realizar las pruebas unitarias de dichas historias de usuarios. La ejecución de dichas pruebas deberá estar automatizado a través de Travis CI.
+En este sprint se van a realizar las historias de usuario core, los más importantes del aplicativo. Estas serían: HU-001, 2, 3, 4, 9, 10, 11, 13, 14, 15, 18, 19, 20. Además de realizar el desarrollo de estas, se deberá realizar las pruebas unitarias de dichas historias de usuarios. La ejecución de dichas pruebas deberá estar automatizado a través de Travis CI.
 
 *	**Sprint 2**. Empezará el día 31 de marzo y acabará el día 11 de mayo.
 En este sprint se añadirán las historias de usuario  4, 5, 6. Se añadirán las pruebas unitarias relativas a estas tres historias de usuarios y se realizarán las pruebas de integración relativas a todas las HU implementadas hasta la fecha. Además, deberán estar implementadas el 85% de las pruebas de interfaz.
