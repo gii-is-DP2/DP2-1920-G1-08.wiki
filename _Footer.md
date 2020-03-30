@@ -83,7 +83,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-004 | 
 | ------------- | 
 |**Como** propietario
-**quiero** añadir comentarios adicionales a mis publicaciones
+**quiero** añadir comentarios adicionales a mis publicaciones y editar mis viviendas
 **para** hacer una descripción mejor de esta.
 **Escenario positivo** El propietario Álvaro Martín añade comentarios en su vivienda y estos aparecen en la descripción de la vivienda y es visible por lo demás usuarios.
 **Escenario negativo** Tras añadir el propietario Álvaro Martín comentarios descriptivos de su vivienda estos no se muestran todos para el resto de los usuarios.
