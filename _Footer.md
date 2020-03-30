@@ -53,10 +53,10 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-001 | 
 | ------------- | 
 |**Como** propietario
-**quiero** poder registrarme en la página web
-**para** dar de alta mi propiedad en venta.
-**Escenario positivo** El propietario se registra con DNI 12345678A, nombre Álvaro, apellidos Martín Molina, género otro, teléfono 698754123, fecha nacimiento 10/10/1990, email alvmarmol, contraseña inmocasa y sin ser inmobiliaria.
-**Escenario negativo** El propietario se puede registrar a pesar de que la contraseña no cumple los requisitos.
+**quiero** tener un listado de mis viviendas
+**para** saber cuales tengo en venta.
+**Escenario positivo** El propietario Álvaro Martín tras haber publicado 5 viviendas se le muestran las 5 en el listado.
+**Escenario negativo** El propietario Álvaro Martín tras haber publicado 5 viviendas se le muestran 4 en el listado.
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**   Propietario
  
