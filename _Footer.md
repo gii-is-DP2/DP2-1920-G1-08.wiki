@@ -200,7 +200,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **para** tener una mejor información ella.
 **Escenario positivo** :  El cliente puede acceder a la información de la vivienda haciendo click sobre ella en la lista de viviendas disponibles.
 **Escenario negativo**: El cliente no puede acceder a la información detallada de la vivienda.
-**Pareja encargada**  Alba Burdallo y Alejandro Molina.
+**Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**  Cliente y vivienda.
 
 | HU-015 *DEPRECATED*| 
@@ -229,7 +229,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **para** pedir más información sobre la vivienda.
 **Escenario positivo** :  El cliente Pepito Pérez le envía un mensaje al propietario Álvaro Martín para solicitar más información sobre la vivienda que tiene este en la avenida de Reina Mercedes.  El propietario recibe correctamente el mensaje y tiene la opción de responderlo.
 **Escenario negativo** El cliente Pepito Pérez envía un mensaje al propietario Álvaro Martín. El propietario no recibe el mensaje.
-*Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
+**Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**  Cliente,propietario y mensaje.
 
 | HU-018 | 
@@ -269,7 +269,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **para** que aparezca la primera en las búsquedas.
 **Escenario positivo** : Tras publicitar una vivienda, esta aparece la primera en la lista de viviendas disponibles. 
 **Escenario negativo** : Tras publicitar una vivienda, esta sigue apareciendo en el mismo orden en la lista de viviendas disponibles (no aparece al principio).
-**Pareja encargada** 
+**Pareja encargada** Alba Burdallo y Alejandro Molina.
 **Entidades** Vivienda
 
 | HU-022 | 
@@ -279,8 +279,8 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **para** garantizar la LPOD
 **Escenario positivo** : Se crea un documento con la información de la aplicación. 
 **Escenario negativo** : Se crea un documento vacío.
-**Pareja encargada** 
-**Entidades** Usuario
+**Pareja encargada** Álvaro Esteban y Miguel Emmanuel Saavedra.
+**Entidades** Usuario, Vivienda, Compra, Visitas, Valoraciones, Mensajes.
 
 | HU-023 | 
 | ------------- | 
@@ -289,7 +289,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **para** garantizar la LPOD
 **Escenario positivo** :  Tras eliminar la cuenta, el usuario no puede acceder a ella ni a ninguna información sobre él (vivienda, compra, etc).
 **Escenario negativo** : Tras eliminar la cuenta, las viviendas que ha publicado siguen apareciendo.
-**Pareja encargada** 
-**Entidades** Usuario
+**Pareja encargada** Alba Burdallo y Alejandro Molina.
+**Entidades** Usuario, Vivienda, Compra, Visitas, Valoraciones, Mensajes.
 
 
