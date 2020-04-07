@@ -262,6 +262,15 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
 **Entidades** UsuarioAdmin y vivienda.
 
+| HU-021 | 
+| ------------- | 
+|**Como** propietario
+**quiero** publicitar y dejar de publicitar mi vivienda
+**para** que aparezca la primera en las búsquedas
+**Escenario positivo** :  
+**Escenario negativo** : 
+**Pareja encargada** 
+**Entidades** Vivienda
 
 
 
