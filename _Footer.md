@@ -272,6 +272,24 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Pareja encargada** 
 **Entidades** Vivienda
 
+| HU-022 | 
+| ------------- | 
+|**Como** usuario
+**quiero** poder descargar toda la información que la aplicación registre sobre mí
+**para** garantizar la LPOD
+**Escenario positivo** :  
+**Escenario negativo** : 
+**Pareja encargada** 
+**Entidades** Usuario
 
+| HU-022 | 
+| ------------- | 
+|**Como** usuario
+**quiero** poder eliminar mi cuenta y toda la información que la aplicación registre sobre mí
+**para** garantizar la LPOD
+**Escenario positivo** :  
+**Escenario negativo** : 
+**Pareja encargada** 
+**Entidades** Usuario
 
 
