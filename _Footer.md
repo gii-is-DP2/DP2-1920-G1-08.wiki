@@ -277,8 +277,8 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** usuario
 **quiero** poder descargar toda la información que la aplicación registre sobre mí
 **para** garantizar la LPOD
-**Escenario positivo** :  
-**Escenario negativo** : 
+**Escenario positivo** : Se crea un documento con la información de la aplicación. 
+**Escenario negativo** : Se crea un documento vacío.
 **Pareja encargada** 
 **Entidades** Usuario
 
@@ -287,8 +287,8 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** usuario
 **quiero** poder eliminar mi cuenta y toda la información que la aplicación registre sobre mí
 **para** garantizar la LPOD
-**Escenario positivo** :  
-**Escenario negativo** : 
+**Escenario positivo** :  Tras eliminar la cuenta, el usuario no puede acceder a ella ni a ninguna información sobre él (vivienda, compra, etc).
+**Escenario negativo** : Tras eliminar la cuenta, las viviendas que ha publicado siguen apareciendo.
 **Pareja encargada** 
 **Entidades** Usuario
 
