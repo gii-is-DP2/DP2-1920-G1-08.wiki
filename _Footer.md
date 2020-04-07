@@ -115,9 +115,9 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** cliente
 **quiero** listar todas las visitas, pasadas y futuras
 **para** poder realizar valoraciones sobre las mismas
-**Escenario positivo** 
-**Escenario negativo** 
-**Pareja encargada**   
+**Escenario positivo** Al cliente le aparecen las visitadas que ha realizado para poder valorarlas.
+**Escenario negativo** Tras haber realizado una visita, al cliente no le aparece dicha visita para valorarla.
+**Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra 
 **Entidades**  Visita.
 
 | HU-007 | 
@@ -133,10 +133,10 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-008 | 
 | ------------- | 
 |**Como** cliente
-**quiero** hacer una búsqueda por zonas
+**quiero** filtrar todas las viviendas (por zonas, por rango de precios, según el número de habitaciones, si es apta para movilidad reducida, etc)
 **para** buscar solo aquellas que me interesan.
-**Escenario positivo** : Tras el cliente hacer click en una zona aparecen las viviendas situadas en esta.
-**Escenario negativo** Tras el cliente clickar en una zona donde sí hay viviendas sale un error "No existen viviendas en esta zona"
+**Escenario positivo** : Tras hacer una búsqueda por rango de precios, aparecen solo aquellas cuyo precio está entre ese rango.
+**Escenario negativo** Tras el cliente clickar en una zona donde sí hay viviendas sale un error "No existen viviendas en esta zona".
 **Pareja encargada**   Alba Burdallo y Alejandro Molina.
 **Entidades**  Cliente y vivienda.
 
@@ -146,12 +146,12 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** cliente
 **quiero** ver un listado de todas las publicaciones recientes
 **para** estar al tanto de las nuevas viviendas en venta.
-**Escenario positivo** El resultado de la búsqueda con fecha 10/01/2020 muestras las viviendas publicadas posterior a esa fecha.
-**Escenario negativo** El resultado de la búsqueda con fecha 10/01/2020 muestras las viviendas publicadas anteriores a esa fecha. 
+**Escenario positivo** La lista de viviendas muestra todas las viviendas disponibles para comprar ordenadas por fecha, de más reciente a más antigua.
+**Escenario negativo** La lista de viviendas muestra todas las viviendas disponibles para comprar pero sin estar ordenadas por fecha.
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente y vivienda
 
-| HU-010 | 
+| HU-010 *DEPRECATED*| 
 | ------------- | 
 |**Como** cliente
 **quiero** hacer una búsqueda por rangos de precio
@@ -167,18 +167,18 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** cliente
 **quiero** poder denunciar los anuncios que sean una estafa
 **para** que sean eliminados.
-**Escenario positivo** : : El cliente Pepito Pérez rellena el formulario de la denuncia al propietario Álvaro Martín ya que ha publicado viviendas falsas.
-**Escenario negativo** Tras el cliente Pepito Pérez realizar la denuncia al propietario Álvaro Martín esta queda registrada pero no aparece a quien es realizada.
+**Escenario positivo** El cliente Pepito Pérez rellena el formulario de la denuncia a una vivienda del propietario Álvaro Martín ya que es una vivienda falsa y la vivienda aparece como denunciada.
+**Escenario negativo** Tras el cliente Pepito Pérez realizar la denuncia al propietario Álvaro Martín esta queda registrada pero no aparece a que vivienda se ha realizado.
 **Pareja encargada** Álvaro Esteban y Miguel Emmanuel Saavedra.
-**Entidades**  Cliente y vivienda.
+**Entidades**  Cliente, Denuncia y vivienda.
 
 | HU-012 | 
 | ------------- | 
 |**Como** cliente
 **quiero** guardar mis "casas favoritas"
 **para** tener un mejor control sobre ellas.
-**Escenario positivo** :  El cliente Pepito Pérez añade las viviendas que más le gustan a su lista de favoritos..
-**Escenario negativo** Cuando el cliente accede a la lista de favoritas aparecen todas las viviendas que él haya visto, las haya añadido o no a la lista de favoritos.
+**Escenario positivo** :  El cliente accede a la lista de favoritos que contiene todas las viviendas que ha agregado él.
+**Escenario negativo** Cuando el cliente accede a la lista de favoritas tras añadir una vivienda, le aparece una lista vacía.
 **Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente y vivienda.
 
@@ -186,24 +186,24 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-013 | 
 | ------------- | 
 |**Como** cliente
-**quiero** añadir una puntuación y comentarios a las visitas que he realizado.
+**quiero** añadir una puntuación y comentarios a las visitas que he realizado
 **para** valorar mi experiencia y compartirla con otros usuarios.
-**Escenario positivo** :  El cliente Pepito Pérez tras realizar una visita decide hacer una valoración de esta a la que le pone un 8 y le añade como comentario que han sido muy atentos con él.
-**Escenario negativo** : Tras realizar la visita el cliente Pepito Pérez decide hacer una valoración en la que comenta que han sido atentos con él pero no da ninguna puntuación.
+**Escenario positivo** :  El cliente Pepito Pérez tras realizar una visita decide hacer una valoración de esta a la que le pone un 4 y le añade como comentario que han sido muy atentos con él.
+**Escenario negativo** : El cliente accede a sus visitas y le aparece la opción de valorar una visita que todavía no ha realizado.
 **Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente, valoraciones y visita.
 
 | HU-014 | 
 | ------------- | 
 |**Como** cliente
-**quiero** visualizar las fechas y horas de visitas de una vivienda.
-**para** poder acudir a verla.
-**Escenario positivo** :  El cliente hace una búsqueda en la que el precio debe oscilar entre 150000 y 200000.
-**Escenario negativo**: El cliente tras hacer click en una vivienda ve las posibles fechas de visita y acude un día de esos y en el momento que lo hace no hay nadie allí para enseñarle la vivienda en cuestión.
+**quiero** visualizar información detallada sobre la vivienda (las fechas y horas de visitas, servicios disponibles cercanos a la vivienda, etc)
+**para** tener una mejor información ella.
+**Escenario positivo** :  El cliente puede acceder a la información de la vivienda haciendo click sobre ella en la lista de viviendas disponibles.
+**Escenario negativo**: El cliente no puede acceder a la información detallada de la vivienda.
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
 **Entidades**  Cliente y vivienda.
 
-| HU-015 | 
+| HU-015 *DEPRECATED*| 
 | ------------- | 
 |**Como** cliente
 **quiero** saber los servicios disponibles cercanos a la vivienda
@@ -213,7 +213,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**  Cliente y vivienda.
 
-| HU-016 | 
+| HU-016 *DEPRECATED*| 
 | ------------- | 
 |**Como** cliente
 **quiero** filtrar las viviendas según el número de habitaciones, si son aptos para movilidad reducida, etc.
@@ -227,9 +227,9 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** cliente
 **quiero** enviar mensajes al propietario de una vivienda
 **para** pedir más información sobre la vivienda.
-**Escenario positivo** :  El cliente Pepito Pérez le envía al propietario Álvaro Martín para solicitar más información sobre la vivienda que tiene este en la avenida de Reina Mercedes.  El mensaje que es recibido por Álvaro tiene como asunto: Vivienda Reina Mercedes..
-**Escenario negativo** El cliente Pepito Pérez envía el mensaje a Álvaro Martín sin ningún asunto. A pesar de ello Álvaro Martín recibe el mensaje.
-**Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
+**Escenario positivo** :  El cliente Pepito Pérez le envía un mensaje al propietario Álvaro Martín para solicitar más información sobre la vivienda que tiene este en la avenida de Reina Mercedes.  El propietario recibe correctamente el mensaje y tiene la opción de responderlo.
+**Escenario negativo** El cliente Pepito Pérez envía un mensaje al propietario Álvaro Martín. El propietario no recibe el mensaje.
+*Pareja encargada**  Álvaro Díaz-Ligüeri y Santiago Martín.
 **Entidades**  Cliente,propietario y mensaje.
 
 | HU-018 | 
@@ -238,7 +238,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **quiero** realizar ofertas a las viviendas
 **para** comprar aquella que me interese.
 **Escenario positivo**  El cliente Pepito Pérez realiza una oferta de 1500000 por la vivienda de Reina Mercedes y queda en estado pendiente.
-**Escenario negativo** La oferta realizada por el cliente Pepito Pérez es rechazada automáticamente.
+**Escenario negativo** El cliente es capaz de realizar un oferta sobre una vivienda ya comprada.
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
 **Entidades**  Cliente,compra y vivienda.
 
@@ -247,28 +247,28 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 |**Como** administrador
 **quiero** ver la demanda y el número de ofertas que se han realizado
 **para** controlar el uso de la página web.
-**Escenario positivo** : El usuario administrador realiza una puja por una vivienda y cuando va a ver el control de todas las pujas le aparece.
-**Escenario negativo** : Tras realizar una puja por una vivienda, la puja de esta aparece por duplicado.
+**Escenario positivo** : El usuario administrador realiza una puja por una vivienda y cuando el administrador va a ver el control de todas las pujas le aparece.
+**Escenario negativo** : Tras realizar una puja por una vivienda, la estadística de las ofertas no se actualiza.
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
-**Entidades**  UsuarioAdmin,compra y vivienda.
+**Entidades**  Compra y Vivienda.
 
 | HU-020 | 
 | ------------- | 
 |**Como** administrador
 **quiero** tener la posibilidad de eliminar un anuncio
 **para** evitar fraudes o spam.
-**Escenario positivo** :  Tras recibir una denuncia de fraude y comprobarse que esta es verdad el usuarioAdmin decide eliminar esta vivienda y ya no aparecerá más en las búsquedas.
-**Escenario negativo** : Tras recibir una denuncia de fraude y comprobarse que esta es verdad el usuarioAdmin decide eliminar esta vivienda y se eliminan todas las que hay en la misma zona.
+**Escenario positivo** :  Tras recibir una denuncia de fraude y comprobarse que esta es verdad el administrador decide eliminar esta vivienda y ya no aparece más en las viviendas publicadas.
+**Escenario negativo** : Tras recibir una denuncia de fraude y comprobarse que esta es verdad el administrador decide eliminar esta vivienda pero sigue apareciendo como vivienda disponible.
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
-**Entidades** UsuarioAdmin y vivienda.
+**Entidades** Vivienda.
 
 | HU-021 | 
 | ------------- | 
 |**Como** propietario
 **quiero** publicitar y dejar de publicitar mi vivienda
-**para** que aparezca la primera en las búsquedas
-**Escenario positivo** :  
-**Escenario negativo** : 
+**para** que aparezca la primera en las búsquedas.
+**Escenario positivo** : Tras publicitar una vivienda, esta aparece la primera en la lista de viviendas disponibles. 
+**Escenario negativo** : Tras publicitar una vivienda, esta sigue apareciendo en el mismo orden en la lista de viviendas disponibles (no aparece al principio).
 **Pareja encargada** 
 **Entidades** Vivienda
 
