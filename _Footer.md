@@ -100,17 +100,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Valoraciones, propietario, vivienda y visita.
 
-| HU-006 | *DEPRECATED*
-| ------------- | 
-|**Como** propietario
-**quiero** añadir imágenes de mi vivienda
-**para** facilitar su venta.
-**Escenario positivo** A medida que el propietario publica una vivienda a la web le añado fotos para que esta sea más visible.
-**Escenario negativo** El propietario añade las fotos a la vivienda que está publicando, pero estas no les aparecen a los clientes.
-**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
-**Entidades**  Propietario y vivienda.
-
-| HU-006 | *DEPRECATED*
+| HU-006 *DEPRECATED* | 
 | ------------- | 
 |**Como** propietario
 **quiero** añadir imágenes de mi vivienda
