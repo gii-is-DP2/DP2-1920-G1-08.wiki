@@ -58,7 +58,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Escenario positivo** El propietario Álvaro Martín tras haber publicado 5 viviendas se le muestran las 5 en el listado.
 **Escenario negativo** El propietario Álvaro Martín tras haber publicado 5 viviendas se le muestran 4 en el listado.
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín.
-**Entidades**   Propietario
+**Entidades**   Propietario y Vivienda.
  
 | HU-002 | 
 | ------------- | 
@@ -66,19 +66,19 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **quiero** ver las solicitudes de compra de mi vivienda
 **para** poder aceptar o rechazar las ofertas de los clientes.
 **Escenario positivo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín, este ve la oferta y decide rechazarla.
-**Escenario negativo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín él la acepta y aparece como rechazada.
+**Escenario negativo** Tras el cliente Pepito Pérez haya efectuado una oferta de 100000€ por una de las viviendas de Álvaro Martín no le permite aceptarla/rechazarla.
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín.
-**Entidades**  Propietario, vivienda y cliente.
+**Entidades**  Propietario, vivienda y compra.
 
 | HU-003 | 
 | ------------- | 
 |**Como** propietario
 **quiero** publicar mi vivienda en venta
 **para** que los usuarios la vean y puedan comprarla.
-**Escenario positivo** El propietario Álvaro Martín publica su vivienda que está situada en la Avda Reina Mercedes nº10 en la planta número 8, en la zona de Heliópolis-Reina Mercedes, con un precio de 150000, dimensiones de 190m2 amueblado, las características de esta vivienda es que un ático amplio con maravillosas vistas. Esta vivienda aparece en las búsquedas de los clientes.
+**Escenario positivo** El propietario Álvaro Martín publica su vivienda que está situada en la Avda Reina Mercedes nº10 en la planta número 8, en la zona de Heliópolis-Reina Mercedes, con un precio de 150000, dimensiones de 190m2 amueblado, las características de esta vivienda es que un ático amplio con maravillosas vistas. Esta vivienda aparece en la lista de viviendas publicadas.
 **Escenario negativo** Cuando el cliente Pepito Pérez busca viviendas le aparece la vivienda publicada por Álvaro Martín pero sin alguna de las características.
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
-**Entidades**  Propietario, vivienda y cliente.
+**Entidades**  Propietario y vivienda.
 
 | HU-004 | 
 | ------------- | 
@@ -96,7 +96,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **quiero** tener acceso a las valoraciones de las visitas que se han realizado a mis viviendas
 **para** tener un Feedback sobre ellas.
 **Escenario positivo** Tras una visita se hace una valoración a la que el propietario de la vivienda accede sin ningún problema.
-**Escenario negativo** Tras una visita se hace una valoración para que el propietario de la vivienda la vea, pero este no puede acceder a ella porque no tiene permiso
+**Escenario negativo** Tras una visita se hace una valoración para que el propietario de la vivienda la vea, pero este no puede acceder a ella porque no tiene permiso.
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Valoraciones, propietario, vivienda y visita.
 
