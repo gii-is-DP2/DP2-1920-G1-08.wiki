@@ -73,7 +73,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-003 | 
 | ------------- | 
 |**Como** propietario
-**quiero** poner a la venta mi vivienda
+**quiero** publicar mi vivienda en venta
 **para** que los usuarios la vean y puedan comprarla.
 **Escenario positivo** El propietario Álvaro Martín publica su vivienda que está situada en la Avda Reina Mercedes nº10 en la planta número 8, en la zona de Heliópolis-Reina Mercedes, con un precio de 150000, dimensiones de 190m2 amueblado, las características de esta vivienda es que un ático amplio con maravillosas vistas. Esta vivienda aparece en las búsquedas de los clientes.
 **Escenario negativo** Cuando el cliente Pepito Pérez busca viviendas le aparece la vivienda publicada por Álvaro Martín pero sin alguna de las características.
@@ -100,7 +100,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Pareja encargada**   Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Valoraciones, propietario, vivienda y visita.
 
-| HU-006 | 
+| HU-006 | *DEPRECATED*
 | ------------- | 
 |**Como** propietario
 **quiero** añadir imágenes de mi vivienda
@@ -109,6 +109,26 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Escenario negativo** El propietario añade las fotos a la vivienda que está publicando, pero estas no les aparecen a los clientes.
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**  Propietario y vivienda.
+
+| HU-006 | *DEPRECATED*
+| ------------- | 
+|**Como** propietario
+**quiero** añadir imágenes de mi vivienda
+**para** facilitar su venta.
+**Escenario positivo** A medida que el propietario publica una vivienda a la web le añado fotos para que esta sea más visible.
+**Escenario negativo** El propietario añade las fotos a la vivienda que está publicando, pero estas no les aparecen a los clientes.
+**Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
+**Entidades**  Propietario y vivienda.
+
+| HU-006 |
+| ------------- | 
+|**Como** cliente
+**quiero** listar todas las visitas, pasadas y futuras
+**para** poder realizar valoraciones sobre las mismas
+**Escenario positivo** 
+**Escenario negativo** 
+**Pareja encargada**   
+**Entidades**  Visita.
 
 | HU-007 | 
 | ------------- | 
@@ -165,9 +185,9 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-012 | 
 | ------------- | 
 |**Como** cliente
-**quiero** guardar mis "viviendas favoritas"
+**quiero** guardar mis "casas favoritas"
 **para** tener un mejor control sobre ellas.
-**Escenario positivo** :  El cliente Pepito Pérez añade las viviendas que más le gustan a su lista de favoritos.
+**Escenario positivo** :  El cliente Pepito Pérez añade las viviendas que más le gustan a su lista de favoritos..
 **Escenario negativo** Cuando el cliente accede a la lista de favoritas aparecen todas las viviendas que él haya visto, las haya añadido o no a la lista de favoritos.
 **Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente y vivienda.
