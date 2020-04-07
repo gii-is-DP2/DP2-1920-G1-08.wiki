@@ -282,7 +282,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Pareja encargada** 
 **Entidades** Usuario
 
-| HU-022 | 
+| HU-023 | 
 | ------------- | 
 |**Como** usuario
 **quiero** poder eliminar mi cuenta y toda la información que la aplicación registre sobre mí
