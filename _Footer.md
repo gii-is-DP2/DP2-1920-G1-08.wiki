@@ -123,10 +123,10 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 | HU-007 | 
 | ------------- | 
 |**Como** cliente ó propietario
-**quiero** poder ser también propietario/cliente
-**para** vender/comprar viviendas.
-**Escenario positivo** : El propietario Álvaro Martín se registra como cliente siendo propietario y ahora tiene el rol de ambos.
-**Escenario negativo** El propietario Álvaro Martín al registrarse como cliente pierde su rol de propietario y desaparecen sus viviendas publicadas.
+**quiero** editar mi perfil
+**para** poder actualizar mis datos.
+**Escenario positivo** : El propietario Álvaro Martín quiere cambiar su DNI ya que lo introdujo mal. El cambio se realiza correctamente.
+**Escenario negativo** : El propietario Álvaro Martín quiere cambiar su DNI ya que lo introdujo mal. El cambio se efectúa pero quedan guardados los dos DNIs juntos.
 **Pareja encargada**   Álvaro Díaz-Ligüeri y Santiago Martín
 **Entidades**  Cliente y propietario.
 
