@@ -290,6 +290,14 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **Escenario positivo** :  Tras eliminar la cuenta, el usuario no puede acceder a ella ni a ninguna información sobre él (vivienda, compra, etc).
 **Escenario negativo** : Tras eliminar la cuenta, las viviendas que ha publicado siguen apareciendo.
 **Pareja encargada** Alba Burdallo y Alejandro Molina.
-**Entidades** Usuario, Vivienda, Compra, Visitas, Valoraciones, Mensajes.
+**Entidades** Usuario, Cliente, Propietario, Vivienda, Compra, Visita, Valoración, Habitación, Denuncia, Mensaje.
 
-
+| HU-024 | 
+| ------------- | 
+|**Como** usuario
+**quiero** poder ver mis datos personales 
+**para** garantizar que son correctos
+**Escenario positivo** :  El usuario accede a todos sus datos y los visualiza correctamente.
+**Escenario negativo** : Un usuario puede acceder a los datos de otro usuario.
+**Pareja encargada** Alba Burdallo y Alejandro Molina.
+**Entidades** Usuario, Cliente, Propietario, Administrador.
