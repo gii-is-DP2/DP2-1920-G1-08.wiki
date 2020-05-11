@@ -42,7 +42,7 @@ El desarrollo del proyecto se va a dividir en 4 sprints. Teniendo en cuenta que 
 En este sprint se van a realizar las historias de usuario core, los más importantes del aplicativo. Estas serían: HU-002, 3, 9, 10, 11, 13, 14, 15, 18, 19, 20. Además de realizar el desarrollo de estas, se deberá realizar las pruebas unitarias de dichas historias de usuarios. La ejecución de dichas pruebas deberá estar automatizado a través de Travis CI.
 
 *	**Sprint 2**. Empezará el día 31 de marzo y acabará el día 11 de mayo.
-En este sprint se añadirán las historias de usuario  4, 5, 6. Se añadirán las pruebas unitarias relativas a estas tres historias de usuarios y se realizarán las pruebas de integración relativas a todas las HU implementadas hasta la fecha. Además, deberán estar implementadas el 85% de las pruebas de interfaz.
+En este sprint se añadirán las historias de usuario 1, 4, 7, 8, 11, 12, 17, 21, 22, 23, 24. Se añadirán las pruebas unitarias relativas a estas tres historias de usuarios y se realizarán las pruebas de integración relativas a todas las HU implementadas hasta la fecha. Además, deberán estar implementadas el 85% de las pruebas de interfaz.
 
 *	**Sprint 3**. Empezará el día 12 de mayo y acabará el día 5 de junio.
 Para este último sprint deberán realizarse las restantes últimas historias de usuario y sus pruebas respectivamente. 
