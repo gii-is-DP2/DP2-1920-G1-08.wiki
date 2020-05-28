@@ -189,7 +189,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **quiero** añadir una puntuación y comentarios a las visitas que he realizado
 **para** valorar mi experiencia y compartirla con otros usuarios.
 **Escenario positivo** :  El cliente Pepito Pérez tras realizar una visita decide hacer una valoración de esta a la que le pone un 4 y le añade como comentario que han sido muy atentos con él.
-**Escenario negativo** : El cliente accede a sus visitas y le aparece la opción de valorar una visita que todavía no ha realizado.
+**Escenario negativo** : El cliente accede a sus visitas e intenta valorar una visita que ya ha sido valorada
 **Pareja encargada**  Álvaro Esteban y Miguel Emmanuel Saavedra.
 **Entidades**  Cliente, valoraciones y visita.
 
