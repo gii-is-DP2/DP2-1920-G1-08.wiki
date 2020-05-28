@@ -248,7 +248,7 @@ Para este último sprint deberán realizarse las restantes últimas historias de
 **quiero** ver la demanda y el número de ofertas que se han realizado
 **para** controlar el uso de la página web.
 **Escenario positivo** : El usuario administrador realiza una puja por una vivienda y cuando el administrador va a ver el control de todas las pujas le aparece.
-**Escenario negativo** : Tras realizar una puja por una vivienda, la estadística de las ofertas no se actualiza.
+**Escenario negativo** : Otro usuario distinto al administrador intenta acceder a las estadísticas de la página.
 **Pareja encargada**  Alba Burdallo y Alejandro Molina.
 **Entidades**  Compra y Vivienda.
 
