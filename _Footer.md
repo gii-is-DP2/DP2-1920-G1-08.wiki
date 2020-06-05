@@ -32,7 +32,7 @@ Inmocasa es una aplicación de una inmobiliaria en la que las personas se pueden
 
 ## Diagrama conceptual
 
-![](https://github.com/gii-is-DP2/DP2-1920-G1-08/blob/develop/doc/UML%20DP2.png)
+![](https://github.com/gii-is-DP2/DP2-1920-G1-08/blob/Entrega-Final/UML%20DP2.png)
 
 
 ## Planificación temporal :clock1:
